@@ -1,1 +1,3 @@
-![](https://kumo-lemon.vercel.app)
+`while (alive) {
+  keepBuilding();
+}`
